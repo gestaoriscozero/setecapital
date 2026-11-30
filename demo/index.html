@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>GRZ Sete Capital · Demonstração</title>
+<meta name="description" content="Demonstração com números de exemplo. Nenhuma conta conectada.">
+<meta property="og:type" content="website"><meta property="og:title" content="GRZ · Demonstração para Sete Capital"><meta property="og:description" content="Veja a proposta do GRZ. Redes e módulos com números de exemplo.">
+<meta property="og:image" content="https://gestaoriscozero.github.io/setecapital/demo/og-setecapital-demo.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Logo do GRZ"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../grz-icon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070b16;color:#f1f3ff;font:16px/1.45 Inter,"Segoe UI",sans-serif}
+.demo{position:sticky;top:0;z-index:3;background:#ffd500;color:#191919;text-align:center;font-weight:700;padding:9px 16px;font-size:14px}
+header,main{max-width:960px;margin:auto;padding:18px 16px}header{display:flex;align-items:center;gap:12px}header img{width:48px;height:48px;border-radius:12px}header div{flex:1}header b{font-size:20px;display:block}
+small,p{color:#a7b0c8}small{font-size:14px}nav{display:flex;flex-wrap:wrap;gap:8px;max-width:960px;margin:auto;padding:0 16px}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border:1px solid #252d4a;border-radius:12px;background:#10162a;color:#d5d9ec;cursor:pointer}button[aria-pressed=true]{background:#7655ed;color:#fff}button:focus-visible,a:focus-visible{outline:3px solid #62e5ee}
+main{scroll-margin-top:40px}h1{font-size:26px;margin:8px 0}.tag{display:inline-block;border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700;background:#ffd500;color:#191919}.real{background:#62e5ee}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}.card{background:#10162a;border:1px solid #252d4a;border-radius:16px;padding:16px;margin:10px 0}.stats .card{margin:0}.card strong{display:block;font-size:26px;color:#62e5ee}.card em{display:block;font-size:12px;color:#ffd970;font-style:normal}
+.bars{display:flex;align-items:end;gap:8px;height:120px;margin-top:10px}.bars i{flex:1;background:#7c5cfc;border-radius:6px 6px 0 0}a{color:#c5b4ff}footer{max-width:960px;margin:auto;padding:20px 16px 40px;color:#a7b0c8;font-size:14px}
+</style></head><body>
+<div class="demo">DEMONSTRAÇÃO · Nenhuma conta conectada</div>
+<header><img src="../grz-icon.svg" alt="GRZ"><div><b>Sete Capital</b><small>Juiz de Fora · GRZ Gestão Risco Zero</small></div><img src="sete.webp" alt="Sete Capital"></header>
+<nav id="nav" aria-label="Telas"></nav><main id="main" aria-live="polite"></main>
+<footer>Apresentação visual da KeepCoding. Fora da tela Google, números, mensagens e datas são fictícios e não representam resultados da Sete Capital nem promessa de resultado. Funções, prazos e valores a confirmar antes da contratação.</footer>
+<script>
+const S={
+"Google":{real:1,d:"Diagnóstico GRZ consultado em 26/11/2026. Não são dados ao vivo.",s:[["90/100","Nota GRZ"],["5,0","Média das avaliações"],["253","Avaliações"],["1,7/mês","Novas avaliações"],["11 de 13","Itens completos"],["1º de 6","Nota GRZ entre empresas comparadas, raio de 2 km"]],l:["Av. Barão do Rio Branco, 2001, sala 1905, Centro, Juiz de Fora","A conferir: categoria principal e dados em outros cadastros"]},
+"Instagram":{u:"https://www.instagram.com/filial.setecapitaljuizdefora/",n:"@filial.setecapitaljuizdefora",d:"Proposta: acompanhar o perfil e as publicações.",s:[["1.000","Seguidores"],["2.500","Alcance"],["120","Interações"]],b:1,l:["Publicação: Como organizar seus documentos","Story: Conheça nossa equipe"]},
+"Facebook":{u:"https://www.facebook.com/profile.php?id=100083384350179",n:"Link do site da empresa, a confirmar",d:"Proposta: acompanhar a página e as mensagens.",s:[["800","Seguidores"],["1.500","Alcance"],["60","Interações"]],b:1,l:["Publicação: Horários e canais de atendimento"]},
+"YouTube":{u:"https://www.youtube.com/channel/UCXT65jFCFZEHg5vuz17P3zA",n:"Canal Sete Capital Oficial. Confirmar o vínculo com a unidade",d:"Proposta: acompanhar vídeos e visualizações.",s:[["500","Inscritos"],["2.000","Visualizações"],["10","Vídeos"]],b:1,l:["Vídeo: Como funciona o primeiro contato"]},
+"LinkedIn":{u:"https://www.linkedin.com/in/sete-capital-assessoria-900053188/",n:"Link do site da empresa, a confirmar",d:"Proposta: acompanhar a presença profissional.",s:[["300","Conexões"],["600","Impressões"],["30","Interações"]],b:1,l:["Publicação: Conheça nossa equipe"]},
+"Tráfego Pago":{d:"Proposta: reunir campanhas. Anúncios dependem da revisão da comunicação e das exigências das plataformas.",s:[["R$ 100","Investimento"],["1.000","Impressões"],["50","Cliques"]],b:1,l:["Campanha fictícia, sem anúncio no ar"]},
+"WhatsApp":{d:"Proposta: organizar contatos e agendamentos.",s:[["10","Conversas"],["4","Agendamentos"],["2","Aguardando equipe"]],l:["Contato fictício: Olá, quero informações.","Resposta automática: Olá! Sou um assistente virtual. Posso encaminhar você para a equipe?"]},
+"Atendimento IA":{d:"Proposta: fazer o primeiro contato e encaminhar à equipe, sem orientação jurídica.",s:[["10","Atendimentos"],["8","Encaminhados"],["2","Em espera"]],l:["1. O assistente avisa que é automático","2. Pede só os dados necessários","3. Encaminha para uma pessoa da equipe"]},
+"Ideias":{d:"Proposta: sugerir conteúdos, com aprovação antes de publicar.",s:[["3","Ideias"],["1","Em revisão"],["0","Publicadas"]],l:["Documentos para levar ao atendimento","Perguntas frequentes","Apresentação da equipe"]},
+"Viral":{d:"Proposta: pesquisar formatos e assuntos em alta.",s:[["5","Temas"],["3","Formatos"],["2","Selecionados"]],l:["Vídeo curto: pergunta e resposta","Carrossel: passo a passo"]},
+"Calendário":{d:"Proposta: organizar as publicações da semana.",s:[["3","Planejadas"],["1","Em revisão"],["0","Publicadas"]],l:["Segunda: perguntas frequentes","Quarta: apresentação da equipe","Sexta: canais de atendimento"]},
+"Habilidades":{d:"Proposta: organizar tarefas repetidas em rotinas.",s:[["2","Rotinas"],["0","Ativas"]],l:["Lembrar a equipe de revisar conteúdos","Preparar o resumo semanal"]},
+"Relatórios":{d:"Proposta: reunir os resultados em um resumo.",s:[["1","Resumo"],["4","Redes"],["0","Contas conectadas"]],b:1,l:["Modelo: visitas, interações, contatos e próximos passos"]}
+};
+const nav=document.getElementById("nav"),main=document.getElementById("main");
+function show(k){
+  const x=S[k],t=x.real?"Dado da consulta":"Exemplo";
+  const link=x.u?`<div class="card"><a href="${x.u}" target="_blank" rel="noopener">Abrir perfil ↗</a><br><small>${x.n}</small><em>Conta não conectada</em></div>`:"";
+  const bars=x.b?`<div class="card"><small>Evolução na semana</small><em>Gráfico de exemplo</em><div class="bars">${[35,50,42,65,58,80,70].map(h=>`<i style="height:${h}%"></i>`).join("")}</div></div>`:"";
+  main.innerHTML=`<span class="tag ${x.real?"real":""}">${x.real?"DADOS DA CONSULTA DE 26/11/2026":"NÚMEROS DE EXEMPLO"}</span><h1>${k}</h1><p>${x.d}</p>${link}<div class="stats">${x.s.map(a=>`<div class="card"><strong>${a[0]}</strong><small>${a[1]}</small><em>${t}</em></div>`).join("")}</div>${bars}${x.l.map(a=>`<div class="card">${a}<em>${x.real?"Diagnóstico GRZ":"Conteúdo de exemplo"}</em></div>`).join("")}`;
+  [...nav.children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===k));
+}
+Object.keys(S).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.onclick=()=>{show(k);main.scrollIntoView({block:"start"})};nav.append(b)});
+show("Google");
+</script></body></html>
